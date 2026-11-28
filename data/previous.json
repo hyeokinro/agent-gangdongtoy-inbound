@@ -3160,6 +3160,11 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1782291115702.png"
       },
+      "GAN0000011": {
+        "name": "패브릭그네의자",
+        "age": "48개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590857050.jpg"
+      },
       "GDN0000083": {
         "name": "[바조]노아와 배",
         "age": "12개월 이상 ~",
@@ -3340,10 +3345,15 @@
         "age": "1개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599034791418.jpg"
       },
-      "GBN0000167": {
-        "name": "[캐스B] 플레이 트렌드스타일 미용놀이",
+      "KBN0000066": {
+        "name": "[고덕점] 그루밍 캣",
         "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765342907023.png"
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702537904906.png"
+      },
+      "KDN0000120": {
+        "name": "[고덕점] 뉴 알파벳 학습 버스",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538000920.png"
       },
       "KDN0000117": {
         "name": "[고덕점] 메가 레이싱트랙",
@@ -3439,6 +3449,11 @@
         "name": "[홀라베이비] 로봇 공구놀이 9in1",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765336045907.png"
+      },
+      "GBN0000167": {
+        "name": "[캐스B] 플레이 트렌드스타일 미용놀이",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765342907023.png"
       },
       "GBN0000169": {
         "name": "[슐라이히] 야생동물세트 17종",
