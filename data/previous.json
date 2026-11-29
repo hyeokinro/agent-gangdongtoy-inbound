@@ -2720,11 +2720,6 @@
       }
     },
     "wait": {
-      "GFN0000001": {
-        "name": "코레카경찰차",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590303959.JPG"
-      },
       "ABN0000038": {
         "name": "[립프로그]아이스크림 카트 디럭스",
         "age": "24개월 이상 ~",
@@ -2744,6 +2739,11 @@
         "name": "[고덕점] 옥토레이 변신 본부 플레이세트",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702542513703.png"
+      },
+      "GFN0000001": {
+        "name": "코레카경찰차",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590303959.JPG"
       },
       "GDN0000060": {
         "name": "클라부 화재경보놀이",
@@ -3025,11 +3025,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701165738861.png"
       },
-      "GDN0000083": {
-        "name": "[바조]노아와 배",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1607415325088.jpg"
-      },
       "GBN0000153": {
         "name": "[립프로그]러빙 오븐 틸",
         "age": "36개월 이상 ~",
@@ -3220,10 +3215,10 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539190258.png"
       },
-      "KDN0000133": {
-        "name": "[고덕점] 빙글빙글 타요주차장놀이",
+      "KBN0000066": {
+        "name": "[고덕점] 그루밍 캣",
         "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539625068.png"
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702537904906.png"
       },
       "KDN0000059": {
         "name": "[고덕점] 스키핑스톤",
@@ -3269,11 +3264,6 @@
         "name": "[고덕점]피자카트 한영버전",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1729910537713.png"
-      },
-      "CDN0000093": {
-        "name": "[브라이트스타트]공놀이 기린 라이트",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349285389.png"
       },
       "DBN0000051": {
         "name": "[리틀타익스]퍼스트 세탁기",
@@ -3389,11 +3379,6 @@
         "name": "[하페]레드브릿지 기차세트",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1604631221901.png"
-      },
-      "GDN0000084": {
-        "name": "[바조]캐슬블럭과 강아지",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1607415492870.jpg"
       },
       "ABN0000009": {
         "name": "[마더가든]오븐베이커리",
