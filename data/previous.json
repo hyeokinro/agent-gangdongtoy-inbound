@@ -1616,11 +1616,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617768199086.jpg"
       },
-      "GDN0000123": {
-        "name": "[립프로그]립빌더 ABC 하우스",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1671188564404.PNG"
-      },
       "GDN0000019": {
         "name": "빙글빙글 옥토퍼스",
         "age": "6개월 이상 ~",
@@ -3085,6 +3080,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558683007.png"
       },
+      "GDN0000139": {
+        "name": "망아지 플레이테이블",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701165738861.png"
+      },
       "GDN0000083": {
         "name": "[바조]노아와 배",
         "age": "12개월 이상 ~",
@@ -3259,11 +3259,6 @@
         "name": "[고덕점] 빅정글 파이터",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539601200.png"
-      },
-      "DDN0000030": {
-        "name": "[자노드]청키퍼즐디노조/쥬",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628061782303.png"
       },
       "KBN0000066": {
         "name": "[고덕점] 그루밍 캣",
@@ -3869,6 +3864,11 @@
         "name": "[리틀]뉴액티비티가든",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1650443489913.PNG"
+      },
+      "ACN0000011": {
+        "name": "[주영토이]뽀로로 빙글빙글 춤추는노래방",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1650518072794.png"
       },
       "CDN0000072": {
         "name": "[블루래빗]꼬꼬맘",
@@ -5319,6 +5319,11 @@
         "name": "뛰뛰빵빵 코리의 모험 공사장 놀이",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701167492991.png"
+      },
+      "GDN0000161": {
+        "name": "뽀로로 멜로디 큐브버스",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701221373781.png"
       },
       "KDN0000141": {
         "name": "[고덕점] DJ뮤직테이블",
