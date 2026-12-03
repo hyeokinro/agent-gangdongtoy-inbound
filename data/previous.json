@@ -301,11 +301,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_62.jpg"
       },
-      "AAN0000003": {
-        "name": "[아이팜]토이 웨건",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617759639390.jpg"
-      },
       "KDN0000069": {
         "name": "[고덕점] 링 던지기",
         "age": "36개월 이상 ~",
@@ -1205,11 +1200,6 @@
         "name": "[고덕점] 얼리러닝컬러콥터",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541708907.png"
-      },
-      "KDN0000096": {
-        "name": "[고덕점] 똑똑한 무선조종 공룡",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538700727.png"
       },
       "KDN0000068": {
         "name": "[고덕점] 아기 케잌세트",
@@ -2351,11 +2341,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541733746.png"
       },
-      "CFN0000015": {
-        "name": "[스텝2]주니어 흔들말",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1604630127328.png"
-      },
       "GDN0000056": {
         "name": "차고지&헬리콥터세트",
         "age": "36개월 이상 ~",
@@ -2721,11 +2706,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628067818494.png"
       },
-      "ADN0000040": {
-        "name": "[브라이트]공놀이고래",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1650517761679.png"
-      },
       "DDN0000092": {
         "name": "[부루마블]클래식",
         "age": "60개월 이상 ~",
@@ -2790,6 +2770,11 @@
         "name": "[나비타]브라운 헤어 드레싱 세트",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710555400131.png"
+      },
+      "ADN0000040": {
+        "name": "[브라이트]공놀이고래",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1650517761679.png"
       },
       "GDN0000142": {
         "name": "멜로디 스마트폰 미키",
@@ -3225,6 +3210,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589594016387.jpg"
       },
+      "ABN0000021": {
+        "name": "[캐스돈]다이슨청소기",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617768908487.jpg"
+      },
       "AFN0000002": {
         "name": "[대호토이즈]실내용BMW(레드)",
         "age": "36개월 이상 ~",
@@ -3395,10 +3385,10 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702537904906.png"
       },
-      "KDN0000094": {
-        "name": "[고덕점] 츄츄레일",
+      "GDN0000132": {
+        "name": "[브이텍]나잡아봐 야옹이",
         "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558485823.png"
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1671504425776.PNG"
       },
       "GAN0000039": {
         "name": "스마트 트램폴린[블루]",
@@ -3439,6 +3429,11 @@
         "name": "[고덕점] 띠띠뽀 말하는 관제센터 놀이세트",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558028279.png"
+      },
+      "KDN0000094": {
+        "name": "[고덕점] 츄츄레일",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558485823.png"
       },
       "KDN0000043": {
         "name": "[고덕점] 판다 DJ 놀이",
