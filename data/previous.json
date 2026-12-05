@@ -1161,11 +1161,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599033623415.jpg"
       },
-      "KDN0000071": {
-        "name": "[고덕점] 소근육놀이 아기상어",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540560940.png"
-      },
       "ADN0000063": {
         "name": "[브이텍]밸런싱 링쌓기저울",
         "age": "12개월 이상 ~",
@@ -1315,6 +1310,11 @@
         "name": "[플레이포에버]자동차3",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617771980712.jpg"
+      },
+      "KDN0000071": {
+        "name": "[고덕점] 소근육놀이 아기상어",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540560940.png"
       },
       "DDN0000137": {
         "name": "[코닉스]띠띠뽀와 타요 무빙정거장",
@@ -2060,6 +2060,11 @@
         "name": "[주영이엔씨] 멜로디 생일케이크 핑크퐁 장난감",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730354033397.jpg"
+      },
+      "DDN0000158": {
+        "name": "[브이텍]낚시놀이세트",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710554251708.png"
       },
       "KDN0000062": {
         "name": "[고덕점] 리싸이클 트럭",
@@ -2860,11 +2865,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1607415052822.jpg"
       },
-      "GDN0000148": {
-        "name": "찰칵 폴라로이드 아기 카메라",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701166734522.png"
-      },
       "GDN0000060": {
         "name": "클라부 화재경보놀이",
         "age": "24개월 이상 ~",
@@ -2939,11 +2939,6 @@
         "name": "[고덕점] 빅레츠고오션월드",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538866628.png"
-      },
-      "GGN0000002": {
-        "name": "수더메도우 모빌(흑백+홀더)",
-        "age": "1개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589874300858.JPG"
       },
       "GBN0000162": {
         "name": "[에프비존] 사랑의 하츄핑 마이크",
@@ -3155,6 +3150,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765259170574.png"
       },
+      "AGN0000011": {
+        "name": "[페도라]카시트(블랙)",
+        "age": "1개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617779135844.jpg"
+      },
       "GDN0000026": {
         "name": "레코딩무선전화놀이",
         "age": "12개월 이상 ~",
@@ -3204,11 +3204,6 @@
         "name": "밴츠붕붕카(화이트)",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599800037561.jpg"
-      },
-      "KDN0000063": {
-        "name": "[고덕점] 소방차",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540692173.png"
       },
       "GDN0000144": {
         "name": "춤추며 배우는 코딩로봇 다이노",
@@ -3355,10 +3350,15 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1660205103370.PNG"
       },
-      "KCN0000020": {
-        "name": "[고덕점] 뽀로로 빙글빙글 춤추는 노래방",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540148301.png"
+      "GDN0000085": {
+        "name": "[숲소리]실꿰기세트",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1607415748622.jpg"
+      },
+      "GDN0000208": {
+        "name": "[홀라베이비] 로봇 공구놀이 9in1",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765336045907.png"
       },
       "KBN0000059": {
         "name": "[고덕점] 쇼핑카트",
@@ -3459,11 +3459,6 @@
         "name": "[미미월드] 똘똘이 유치원",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765261024714.png"
-      },
-      "GDN0000208": {
-        "name": "[홀라베이비] 로봇 공구놀이 9in1",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765336045907.png"
       },
       "GFN0000010": {
         "name": "[홀라베이비] 스마트 러닝 트레인 붕붕카",
@@ -3954,6 +3949,11 @@
         "name": "[립프로그]ABC 자석놀이",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1672193574431.PNG"
+      },
+      "AAN0000017": {
+        "name": "센소리볼 9P세트",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1672201867061.png"
       },
       "CDN0000078": {
         "name": "[홀라]디제이파티드럼",
@@ -4890,11 +4890,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1604630127328.png"
       },
-      "GDN0000091": {
-        "name": "[짐보리/맥포머스]미라클브레인세트258",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1607416150406.jpg"
-      },
       "AAN0000000": {
         "name": "[브라이트]라이언스텝터",
         "age": "6개월 이상 ~",
@@ -5754,11 +5749,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1778199751438.png"
       },
-      "HSN0000100": {
-        "name": "[캠핑팩]홈캠핑(텐트+놀잇감)",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1786077775107.png"
-      },
       "HSN0000164": {
         "name": "[산타팩]루돌프 상하복(XL)",
         "age": "48개월 이상 ~",
@@ -5778,6 +5768,11 @@
         "name": "[캠핑팩]곤충채집도구",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1786077717617.png"
+      },
+      "HSN0000100": {
+        "name": "[캠핑팩]홈캠핑(텐트+놀잇감)",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1786077775107.png"
       },
       "HSN0000051": {
         "name": "[물놀이팩]니모수영복(2XL)+유아보트",
@@ -5838,11 +5833,6 @@
         "name": "[놀이팩]레이싱 핸들게임",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1773139070366.png"
-      },
-      "HSN0000147": {
-        "name": "[파티팩]마리오 코스튬 슈트(S)",
-        "age": "1개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1793336078788.png"
       },
       "HSN0000104": {
         "name": "[캠핑팩]테이블체어세트(민트)",
