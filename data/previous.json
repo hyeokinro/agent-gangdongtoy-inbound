@@ -2965,11 +2965,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1629942636085.png"
       },
-      "GFN0000001": {
-        "name": "코레카경찰차",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590303959.JPG"
-      },
       "KBN0000086": {
         "name": "[고덕점]퍼스트 냉장고",
         "age": "24개월 이상 ~",
@@ -3034,6 +3029,11 @@
         "name": "리틀 드라이버",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701221615837.png"
+      },
+      "GFN0000001": {
+        "name": "코레카경찰차",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590303959.JPG"
       },
       "KBN0000076": {
         "name": "[고덕점] 옥토레이 변신 본부 플레이세트",
@@ -3295,11 +3295,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538000920.png"
       },
-      "GBN0000080": {
-        "name": "뽀로로 변신 경찰차",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1650521146402.PNG"
-      },
       "ABN0000040": {
         "name": "[영실업]콩콩이와 119병원세트",
         "age": "36개월 이상 ~",
@@ -3350,15 +3345,20 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1660205103370.PNG"
       },
-      "GDN0000085": {
-        "name": "[숲소리]실꿰기세트",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1607415748622.jpg"
-      },
       "GDN0000208": {
         "name": "[홀라베이비] 로봇 공구놀이 9in1",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765336045907.png"
+      },
+      "KBN0000085": {
+        "name": "[고덕점]퍼스트 식기세척기",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1729909024085.png"
+      },
+      "DEN0000000": {
+        "name": "[스틱오]아기상어 프렌즈 세트",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710553879560.png"
       },
       "KBN0000059": {
         "name": "[고덕점] 쇼핑카트",
@@ -3390,20 +3390,10 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703565706697.png"
       },
-      "DEN0000000": {
-        "name": "[스틱오]아기상어 프렌즈 세트",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710553879560.png"
-      },
       "DBN0000040": {
         "name": "[피셔]러닝 가든 앤 키친",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710564559677.png"
-      },
-      "KBN0000085": {
-        "name": "[고덕점]퍼스트 식기세척기",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1729909024085.png"
       },
       "KBN0000088": {
         "name": "[고덕점]실제같은 쇼핑카트",
@@ -3529,11 +3519,6 @@
         "name": "응급차량미니카13종",
         "age": "48개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1598948294409.JPG"
-      },
-      "GDN0000044": {
-        "name": "펭귄오뚝이",
-        "age": "1개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1599026963427.jpg"
       },
       "CAN0000018": {
         "name": "말랑볼링친구들",
@@ -4815,11 +4800,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589591363124.jpg"
       },
-      "GDN0000003": {
-        "name": "[브이텍]스스로굴러가는깜짝볼",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589592263848.JPG"
-      },
       "GEN0000012": {
         "name": "오감발달블럭",
         "age": "12개월 이상 ~",
@@ -4834,11 +4814,6 @@
         "name": "망치놀이",
         "age": "1개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589595157074.jpg"
-      },
-      "GDN0000040": {
-        "name": "공놀이 고래",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589871044839.jpg"
       },
       "CCN0000019": {
         "name": "퍼커션세트",
@@ -5059,11 +5034,6 @@
         "name": "미키와친구들 자동차 병원놀이",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701163342021.png"
-      },
-      "GDN0000146": {
-        "name": "RC우주선범퍼 [개구리]",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701166601294.png"
       },
       "GDN0000150": {
         "name": "빙글빙글 스피닝 헬리콥터",
@@ -5574,11 +5544,6 @@
         "name": "[아이코닉스] 집게트럭 너클",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765247221844.png"
-      },
-      "GDN0000204": {
-        "name": "[하베브릭스] 꼬마몬테 숫자미로",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765257728259.png"
       },
       "GFN0000007": {
         "name": "[리틀타익스] 리틀 꼬마 스쿠터",
