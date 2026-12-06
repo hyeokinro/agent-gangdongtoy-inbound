@@ -3435,11 +3435,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765430197053.png"
       },
-      "CGN0000109": {
-        "name": "와이즈체어 범보부스터(올리브)",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1782291345507.png"
-      },
       "CCN0000010": {
         "name": "컬러풀아기피아노",
         "age": "6개월 이상 ~",
@@ -4125,6 +4120,11 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1562809756803.jpg"
       },
+      "GAN0000015": {
+        "name": "딸랑이 푸쉬토이",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589591121089.jpg"
+      },
       "GDN0000019": {
         "name": "빙글빙글 옥토퍼스",
         "age": "6개월 이상 ~",
@@ -4160,11 +4160,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599726785905.JPG"
       },
-      "CFN0000016": {
-        "name": "[스텝2]아미코안전그네 노랑",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1604630358432.png"
-      },
       "CDN0000068": {
         "name": "[피셔프라이스] 링키멀즈 풀어롱 고슴도치",
         "age": "6개월 이상 ~",
@@ -4174,6 +4169,11 @@
         "name": "[맬리사엔더그]사운드퍼즐(야행 소방서 악기)",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1606897297489.png"
+      },
+      "GDN0000093": {
+        "name": "[르토이반]동물친구들",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1607416325981.jpg"
       },
       "ADN0000000": {
         "name": "[사라앤]엘리스&루이스",
@@ -5185,11 +5185,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1782200693789.jpg"
       },
-      "CAN0000015": {
-        "name": "쿠쿠그네",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_15.jpg"
-      },
       "CCN0000005": {
         "name": "베이비밴드",
         "age": "6개월 이상 ~",
@@ -5254,11 +5249,6 @@
         "name": "브이텍 걸음마보조기",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1594089810516.jpg"
-      },
-      "GDN0000007": {
-        "name": "빅 카고트럭(레드)",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1599034936233.jpg"
       },
       "GDN0000008": {
         "name": "빅 카고트럭(블루)",
