@@ -1201,11 +1201,6 @@
         "age": "1개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_151.jpg"
       },
-      "KDN0000104": {
-        "name": "[고덕점] 댄싱 유니콘",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538306766.png"
-      },
       "KDN0000084": {
         "name": "[고덕점] 디자인 드릴 로봇",
         "age": "36개월 이상 ~",
@@ -1241,11 +1236,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589593784979.jpg"
       },
-      "KCN0000011": {
-        "name": "[고덕점] 리틀밴드 멜로디터치 피아노",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539018198.png"
-      },
       "GDN0000181": {
         "name": "[스킵합] 꿀벌 라이더",
         "age": "36개월 이상 ~",
@@ -1275,6 +1265,11 @@
         "name": "[디자인연]푸시피시",
         "age": "60개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628070805892.png"
+      },
+      "KCN0000011": {
+        "name": "[고덕점] 리틀밴드 멜로디터치 피아노",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539018198.png"
       },
       "GDN0000021": {
         "name": "로데오루스터",
