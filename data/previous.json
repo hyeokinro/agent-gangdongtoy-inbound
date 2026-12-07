@@ -21,11 +21,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617772084383.jpg"
       },
-      "KDN0000147": {
-        "name": "[고덕점] 기운센 2in1 포크레인붕붕카",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703553950620.png"
-      },
       "GDN0000076": {
         "name": "공사차량미니카12종",
         "age": "48개월 이상 ~",
@@ -215,6 +210,11 @@
         "name": "(르토이반) 피자",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589593535507.jpg"
+      },
+      "ABN0000021": {
+        "name": "[캐스돈]다이슨청소기",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617768908487.jpg"
       },
       "GDN0000059": {
         "name": "클라부 컬러세트",
@@ -3420,6 +3420,11 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1672201104352.png"
       },
+      "AGN0000014": {
+        "name": "학습 테이블 멜로디 에듀 테이블",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1672204953272.png"
+      },
       "GAN0000038": {
         "name": "리틀 베이비 범 액티비티 워커",
         "age": "6개월 이상 ~",
@@ -3869,11 +3874,6 @@
         "name": "[손오공]옥토넛 변신본부 플레이세트",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710555343514.png"
-      },
-      "DDN0000141": {
-        "name": "[코닉스]레스큐타요 sos출동센터",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710563131969.png"
       },
       "DDN0000137": {
         "name": "[코닉스]띠띠뽀와 타요 무빙정거장",
@@ -4750,11 +4750,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617772923387.jpg"
       },
-      "ADN0000017": {
-        "name": "[아이코닉스]타요운전놀이",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617773342807.jpg"
-      },
       "ADN0000025": {
         "name": "[브이텍]스마트캐리어",
         "age": "12개월 이상 ~",
@@ -4799,6 +4794,11 @@
         "name": "[레고]놀이공원",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628071361245.png"
+      },
+      "DDN0000096": {
+        "name": "[레고]주차장과세차장",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628071415258.png"
       },
       "DDN0000104": {
         "name": "[레고]스케이트공원",
