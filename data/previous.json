@@ -2800,11 +2800,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599026341182.jpg"
       },
-      "GDN0000143": {
-        "name": "타요 말하는 미니카 자판기",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701166328525.png"
-      },
       "KDN0000115": {
         "name": "[고덕점] 빙글빙글 해저 탐험",
         "age": "6개월 이상 ~",
@@ -2929,6 +2924,11 @@
         "name": "[자노드]피사의사탑",
         "age": "60개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628061207647.png"
+      },
+      "GDN0000143": {
+        "name": "타요 말하는 미니카 자판기",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701166328525.png"
       },
       "GDN0000205": {
         "name": "[브루더] MAN 로더",
@@ -4030,11 +4030,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1672200639385.png"
       },
-      "CGN0000071": {
-        "name": "[브라이트스타트]바운스 액티비티 점퍼루(그린)",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1672207229228.jpg"
-      },
       "GAN0000037": {
         "name": "액티비티 코끼리 농구대",
         "age": "24개월 이상 ~",
@@ -4529,11 +4524,6 @@
         "name": "클래식 실로폰",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_52.jpg"
-      },
-      "CDN0000005": {
-        "name": "[브이텍]뉴스스로굴러가는깜짝볼",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_57.jpg"
       },
       "CFN0000005": {
         "name": "사운드범퍼카",
@@ -5285,10 +5275,20 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730168707540.png"
       },
+      "CBN0000061": {
+        "name": "[브이텍]2in1 다이노 파크",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349736604.png"
+      },
       "CBN0000060": {
         "name": "[리틀타익스]퍼스트 세탁기",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349770512.png"
+      },
+      "CAN0000058": {
+        "name": "[아이코닉스]3in1 스포츠센터",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349870151.png"
       },
       "DBN0000048": {
         "name": "[캐스B]플레이 리틀맘 그린 작동주방놀이 7종세트",
