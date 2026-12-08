@@ -876,6 +876,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538059209.png"
       },
+      "CBN0000020": {
+        "name": "쿡&다이닝세트",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1599801460756.png"
+      },
       "DDN0000040": {
         "name": "[벨레덕]호박",
         "age": "48개월 이상 ~",
@@ -1175,11 +1180,6 @@
         "name": "샐러드세트(야채썰기)",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589593353181.jpg"
-      },
-      "CBN0000020": {
-        "name": "쿡&다이닝세트",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1599801460756.png"
       },
       "DDN0000086": {
         "name": "[보약게임]플라잉치즈",
@@ -1926,6 +1926,11 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628061962147.png"
       },
+      "CBN0000069": {
+        "name": "[베이비아인슈타인]매직터치 계산대",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1751433258399.jpg"
+      },
       "KDN0000098": {
         "name": "[고덕점] 도형 맞추기 시계",
         "age": "36개월 이상 ~",
@@ -2165,6 +2170,11 @@
         "name": "[구디우디]오리푸쉬",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617760364393.jpg"
+      },
+      "CCN0000012": {
+        "name": "클래식 실로폰",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_52.jpg"
       },
       "DDN0000097": {
         "name": "[레고]해변출동",
@@ -3105,11 +3115,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541072707.png"
       },
-      "KBN0000083": {
-        "name": "[고덕점]피자카트 한영버전",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1729910537713.png"
-      },
       "CBN0000043": {
         "name": "[하페] 고기굽기 주방놀이",
         "age": "36개월 이상 ~",
@@ -3125,6 +3130,11 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703565706697.png"
       },
+      "KDN0000059": {
+        "name": "[고덕점] 스키핑스톤",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541043945.png"
+      },
       "KDN0000102": {
         "name": "[고덕점] 띠띠뽀 말하는 관제센터 놀이세트",
         "age": "36개월 이상 ~",
@@ -3134,6 +3144,11 @@
         "name": "[피셔]러닝 가든 앤 키친",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710564559677.png"
+      },
+      "KBN0000083": {
+        "name": "[고덕점]피자카트 한영버전",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1729910537713.png"
       },
       "KBN0000088": {
         "name": "[고덕점]실제같은 쇼핑카트",
@@ -3449,11 +3464,6 @@
         "name": "[고덕점]6IN1 트위스트 에듀큐브",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1729910389019.png"
-      },
-      "CDN0000087": {
-        "name": "[브이텍]밸런싱 링쌓기저울",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349615479.png"
       },
       "DBN0000050": {
         "name": "[리틀타익스]퍼스트 냉장고",
