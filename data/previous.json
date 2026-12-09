@@ -1096,11 +1096,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710479569248.JPG"
       },
-      "DDN0000032": {
-        "name": "[플랜토이즈]공룡퍼즐",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628061902481.png"
-      },
       "GEN0000015": {
         "name": "맨하탄블럭",
         "age": "1개월 이상 ~",
@@ -1141,11 +1136,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765246061852.png"
       },
-      "GGN0000024": {
-        "name": "[코닉스]알루 에듀하우스",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1733211178309.PNG"
-      },
       "GCN0000012": {
         "name": "악기 웨이브드럼(레드)",
         "age": "12개월 이상 ~",
@@ -1170,6 +1160,11 @@
         "name": "허니비마켓 소시지상자",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589593496296.jpg"
+      },
+      "DDN0000032": {
+        "name": "[플랜토이즈]공룡퍼즐",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628061902481.png"
       },
       "GDN0000046": {
         "name": "응급자동차세트",
@@ -3915,6 +3910,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538979549.png"
       },
+      "KDN0000088": {
+        "name": "[고덕점] 리틀 트레인",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539001900.png"
+      },
       "KDN0000140": {
         "name": "[고덕점] 바하마낚시게임",
         "age": "24개월 이상 ~",
@@ -4460,6 +4460,11 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1672200639385.png"
       },
+      "ADN0000053": {
+        "name": "키즈팝 댄스 파티",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1672202453098.png"
+      },
       "GAN0000037": {
         "name": "액티비티 코끼리 농구대",
         "age": "24개월 이상 ~",
@@ -4934,6 +4939,11 @@
         "name": "[영실업]콩순이 말하는 청진기",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1751433142189.png"
+      },
+      "CDN0000102": {
+        "name": "[베이비아인슈타인]뮤지컬 무빙 문어아빠",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1751435737111.jpg"
       },
       "GDN0000194": {
         "name": "[브라이트스타트] 공놀이 정글트리",
