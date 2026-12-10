@@ -236,11 +236,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703559305014.png"
       },
-      "GDN0000145": {
-        "name": "타요 고속도로 하이패스",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701166519534.png"
-      },
       "CEN0000003": {
         "name": "뉴 농장꼭지퍼즐",
         "age": "6개월 이상 ~",
@@ -280,6 +275,11 @@
         "name": "클라부 컬러세트",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1598949250805.JPG"
+      },
+      "GDN0000145": {
+        "name": "타요 고속도로 하이패스",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701166519534.png"
       },
       "GDN0000189": {
         "name": "[브이텍]멜로디 덤프트럭",
@@ -1006,11 +1006,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765250209349.png"
       },
-      "ABN0000009": {
-        "name": "[마더가든]오븐베이커리",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617767930014.jpg"
-      },
       "GBN0000037": {
         "name": "아이스크림카운터놀이",
         "age": "36개월 이상 ~",
@@ -1080,11 +1075,6 @@
         "name": "[고덕점] 콩순이코딩붕어빵가게",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703567028582.png"
-      },
-      "GDN0000215": {
-        "name": "[피노키오] 아기상어 경찰 네비게이션 운전 놀이",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1766046467622.png"
       },
       "DDN0000132": {
         "name": "[리틀]액티비티 윈도우",
@@ -4150,6 +4140,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1607416007520.jpg"
       },
+      "ACN0000008": {
+        "name": "[지나월드]뽀로로드럼",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617771078086.jpg"
+      },
       "ADN0000006": {
         "name": "[플레이포에버]자동차3",
         "age": "36개월 이상 ~",
@@ -5989,6 +5984,11 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1793326456431.png"
       },
+      "HSN0000011": {
+        "name": "[놀이팩]코코지 상상력자극 3종세트",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1773138420782.png"
+      },
       "HSN0000139": {
         "name": "[파티팩]컬러토비 보라옷(S)",
         "age": "12개월 이상 ~",
@@ -6018,6 +6018,11 @@
         "name": "[놀이팩]마이퍼스트북NO.16.고양이(작은책)",
         "age": "1개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1773137969724.png"
+      },
+      "HSN0000041": {
+        "name": "[놀이팩]티라노사우루스 RC공룡",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1773142118593.png"
       },
       "HSN0000004": {
         "name": "[놀이팩]마이퍼스트북NO3.우주(큰책)",
