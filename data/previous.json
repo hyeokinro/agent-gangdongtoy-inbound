@@ -121,6 +121,11 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599032360550.jpg"
       },
+      "DEN0000003": {
+        "name": "[스틱오]피싱세트",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710553766249.png"
+      },
       "KDN0000137": {
         "name": "[고덕점] 쥬라기월드 트래커 다이노팩",
         "age": "36개월 이상 ~",
@@ -155,11 +160,6 @@
         "name": "[브루더] MAN 로더",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765259170574.png"
-      },
-      "DEN0000003": {
-        "name": "[스틱오]피싱세트",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710553766249.png"
       },
       "GBN0000078": {
         "name": "[숲소리]소꿉놀이세트V2",
@@ -751,11 +751,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599029181805.jpg"
       },
-      "DDN0000144": {
-        "name": "[코닉스]뽀로로EQ테마파크",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710562724440.png"
-      },
       "GBN0000015": {
         "name": "야채세트(라두가그레이즈)",
         "age": "36개월 이상 ~",
@@ -845,6 +840,11 @@
         "name": "[하페]레드브릿지 기차세트",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1604631221901.png"
+      },
+      "DDN0000144": {
+        "name": "[코닉스]뽀로로EQ테마파크",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710562724440.png"
       },
       "DDN0000061": {
         "name": "[타일블록스]레인보우",
@@ -1520,11 +1520,6 @@
         "name": "크록심포니",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1592360375646.JPG"
-      },
-      "ACN0000007": {
-        "name": "[브랜드B]파람팜팜악기",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617771005210.jpg"
       },
       "DDN0000035": {
         "name": "[하페]고리와퍼즐",
@@ -2481,11 +2476,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1660204632368.jpg"
       },
-      "DDN0000158": {
-        "name": "[브이텍]낚시놀이세트",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710554251708.png"
-      },
       "DDN0000120": {
         "name": "[주영이엔씨] 멜로디 생일케이크 핑크퐁 장난감",
         "age": "36개월 이상 ~",
@@ -2825,11 +2815,6 @@
         "name": "탑 트럭(레드)",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589595208161.jpg"
-      },
-      "KDN0000051": {
-        "name": "[고덕점] 멜로디 오션 에듀볼",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539219129.png"
       },
       "CBN0000060": {
         "name": "[리틀타익스]퍼스트 세탁기",
@@ -4084,11 +4069,6 @@
         "name": "[브리오]디럭스 화물기차세트",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1607416007520.jpg"
-      },
-      "ACN0000008": {
-        "name": "[지나월드]뽀로로드럼",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617771078086.jpg"
       },
       "ADN0000020": {
         "name": "[브리오]월드소방서세트",
