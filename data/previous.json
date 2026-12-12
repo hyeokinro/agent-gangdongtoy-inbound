@@ -86,11 +86,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1598949302607.JPG"
       },
-      "GDN0000202": {
-        "name": "[리틀타익스] 리틀큐티버그",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765257074054.png"
-      },
       "GBN0000146": {
         "name": "[토이트론]달님이 에어프라이어",
         "age": "36개월 이상 ~",
@@ -2166,11 +2161,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589592263848.JPG"
       },
-      "GDN0000036": {
-        "name": "댄싱로봇빗보",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1599029022162.jpg"
-      },
       "GDN0000146": {
         "name": "RC우주선범퍼 [개구리]",
         "age": "6개월 이상 ~",
@@ -2661,11 +2651,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1733277717592.jpg"
       },
-      "GAN0000043": {
-        "name": "[리틀타익스]액티비티가든",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1733296015695.jpg"
-      },
       "GEN0000017": {
         "name": "멘델의 유전법칙",
         "age": "1개월 이상 ~",
@@ -3035,11 +3020,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730169298599.png"
       },
-      "CCN0000024": {
-        "name": "[비키즈]뮤직센터(10-IN-1)",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1751432864086.png"
-      },
       "KDN0000135": {
         "name": "[고덕점] 엉금엉금멜로디달팽이",
         "age": "24개월 이상 ~",
@@ -3280,11 +3260,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765430197053.png"
       },
-      "KBN0000088": {
-        "name": "[고덕점]실제같은 쇼핑카트",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730189866201.png"
-      },
       "GDN0000212": {
         "name": "[맥포머스] 애니멀 점블 60PCS",
         "age": "24개월 이상 ~",
@@ -3365,6 +3340,16 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349983557.png"
       },
+      "DDN0000044": {
+        "name": "[플랜토이즈]망치놀이",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628067044547.png"
+      },
+      "CBN0000070": {
+        "name": "[컬렉타]야생동물 30종",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1752539758110.png"
+      },
       "KDN0000124": {
         "name": "[고덕점] 엄마까투리 멜로디 풍차",
         "age": "12개월 이상 ~",
@@ -3385,10 +3370,10 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710554428927.png"
       },
-      "KBN0000083": {
-        "name": "[고덕점]피자카트 한영버전",
+      "KBN0000088": {
+        "name": "[고덕점]실제같은 쇼핑카트",
         "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1729910537713.png"
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730189866201.png"
       },
       "GBN0000153": {
         "name": "[립프로그]러빙 오븐 틸",
@@ -3404,11 +3389,6 @@
         "name": "[씨투엠뉴]랜드로버 붕붕카",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1752294330979.png"
-      },
-      "CBN0000070": {
-        "name": "[컬렉타]야생동물 30종",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1752539758110.png"
       },
       "GAN0000045": {
         "name": "[디즈니베이비] 픽앤팝 걸음마장난감",
@@ -3984,6 +3964,11 @@
         "name": "[고덕점] 엄마까투리 소방구조대",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541801372.png"
+      },
+      "KDN0000139": {
+        "name": "[고덕점] 테이크얼롱프린세스테일즈모빌",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703554607023.png"
       },
       "KDN0000132": {
         "name": "[고덕점] 주니어퓨처북 옥토넛펜",
@@ -5359,11 +5344,6 @@
         "name": "[브이텍]4in1 알파벳 트레인 붕붕카",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1672207189878.jpg"
-      },
-      "AGN0000015": {
-        "name": "띠띠뽀 에듀 테이블",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1672365070881.png"
       },
       "GBN0000091": {
         "name": "콩순이 알록달록 카페놀이",
