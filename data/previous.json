@@ -2770,11 +2770,6 @@
         "age": "1개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617778947246.jpg"
       },
-      "GDN0000209": {
-        "name": "[블루레빗]꼬꼬맘",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765340957946.png"
-      },
       "GEN0000035": {
         "name": "애완동물입체퍼즐",
         "age": "24개월 이상 ~",
@@ -2895,11 +2890,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765259555753.png"
       },
-      "GDN0000187": {
-        "name": "[브이텍]스마트 러닝 태블릿",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1733278331836.jpg"
-      },
       "DDN0000026": {
         "name": "[자노드]피사의사탑",
         "age": "60개월 이상 ~",
@@ -2939,6 +2929,11 @@
         "name": "타요 고속도로 하이패스",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701166519534.png"
+      },
+      "GDN0000209": {
+        "name": "[블루레빗]꼬꼬맘",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765340957946.png"
       },
       "KDN0000075": {
         "name": "[고덕점] 반짝반짝 케이크링쌓기",
@@ -3245,10 +3240,10 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349983557.png"
       },
-      "KDN0000117": {
-        "name": "[고덕점] 메가 레이싱트랙",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539190258.png"
+      "DDN0000044": {
+        "name": "[플랜토이즈]망치놀이",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628067044547.png"
       },
       "KDN0000063": {
         "name": "[고덕점] 소방차",
@@ -4700,20 +4695,10 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589591363124.jpg"
       },
-      "GDN0000003": {
-        "name": "[브이텍]스스로굴러가는깜짝볼",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589592263848.JPG"
-      },
       "GEN0000012": {
         "name": "오감발달블럭",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589594717180.JPG"
-      },
-      "GEN0000013": {
-        "name": "6가지 계절그림 맞추기큐브",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589594741230.jpg"
       },
       "GDN0000010": {
         "name": "망치놀이",
@@ -4920,11 +4905,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701161094497.png"
       },
-      "GBN0000093": {
-        "name": "미키와친구들 만능공구놀이",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701163247814.png"
-      },
       "GBN0000094": {
         "name": "미키와친구들 자동차 병원놀이",
         "age": "24개월 이상 ~",
@@ -4939,11 +4919,6 @@
         "name": "[고덕점] 리싸이클 트럭",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538947516.jpg"
-      },
-      "KAN0000011": {
-        "name": "[고덕점] 베이비 스포츠센터",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539382532.png"
       },
       "KDN0000146": {
         "name": "[고덕점] 뽀로로 노래하고 말하는 전화기",
