@@ -191,11 +191,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1660204364533.PNG"
       },
-      "GFN0000001": {
-        "name": "코레카경찰차",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590303959.JPG"
-      },
       "AGN0000011": {
         "name": "[페도라]카시트(블랙)",
         "age": "1개월 이상 ~",
@@ -290,6 +285,11 @@
         "name": "[키움하우스]라이트업뮤지컬버스",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730169298599.png"
+      },
+      "GFN0000001": {
+        "name": "코레카경찰차",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590303959.JPG"
       },
       "GBN0000006": {
         "name": "리본도트주방놀이",
@@ -601,11 +601,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617768245873.jpg"
       },
-      "KBN0000060": {
-        "name": "[고덕점] 아기의사 돌리",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541498757.png"
-      },
       "ADN0000004": {
         "name": "[플레이포에버]자동차1",
         "age": "36개월 이상 ~",
@@ -635,6 +630,11 @@
         "name": "[베케라]가스스테이션",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617777884680.jpg"
+      },
+      "KBN0000060": {
+        "name": "[고덕점] 아기의사 돌리",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541498757.png"
       },
       "GDN0000158": {
         "name": "립스토리 [한영버전]",
@@ -2090,11 +2090,6 @@
         "name": "[쁘띠베베]회전목마드럼",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617771456082.jpg"
-      },
-      "KBN0000067": {
-        "name": "[고덕점] 알록달록 송이 미용실",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703567220129.png"
       },
       "KDN0000138": {
         "name": "[고덕점] 할리갈리 컵스 딜럭스",
@@ -5913,11 +5908,6 @@
         "name": "[물놀이팩]구명조끼+보트모래놀이",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1778139295178.png"
-      },
-      "HSN0000081": {
-        "name": "[물놀이팩]풀장+목욕책",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1778218762261.png"
       },
       "HSN0000180": {
         "name": "[산타팩]핸들 눈썰매(블루)",
