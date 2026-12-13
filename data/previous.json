@@ -881,11 +881,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765426997707.png"
       },
-      "GAN0000038": {
-        "name": "리틀 베이비 범 액티비티 워커",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701162363486.png"
-      },
       "GCN0000014": {
         "name": "스탠드밴드",
         "age": "36개월 이상 ~",
@@ -2820,6 +2815,11 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541466184.png"
       },
+      "KAN0000010": {
+        "name": "[고덕점] 걸음마 학습기 [한영버전]",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702537829045.png"
+      },
       "KDN0000115": {
         "name": "[고덕점] 빙글빙글 해저 탐험",
         "age": "6개월 이상 ~",
@@ -4709,11 +4709,6 @@
         "name": "소방차(그린토이즈)",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599032321381.jpg"
-      },
-      "GDN0000080": {
-        "name": "에듀테이블",
-        "age": "1개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1599033978290.jpg"
       },
       "CBN0000031": {
         "name": "쇼핑카트",
