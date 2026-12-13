@@ -2121,11 +2121,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701164977292.png"
       },
-      "CBN0000031": {
-        "name": "쇼핑카트",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1599792719664.jpg"
-      },
       "DDN0000087": {
         "name": "[코리아보드]루미큐브",
         "age": "60개월 이상 ~",
@@ -2795,11 +2790,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710479662296.JPG"
       },
-      "CGN0000108": {
-        "name": "와이즈체어 범보부스터(애쉬크림)",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1782291115702.png"
-      },
       "GDN0000127": {
         "name": "[대성]말하는 포크레인",
         "age": "36개월 이상 ~",
@@ -2995,11 +2985,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599034147285.jpg"
       },
-      "GFN0000001": {
-        "name": "코레카경찰차",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590303959.JPG"
-      },
       "GDN0000202": {
         "name": "[리틀타익스] 리틀큐티버그",
         "age": "6개월 이상 ~",
@@ -3040,10 +3025,20 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1659664695076.jpg"
       },
+      "CGN0000107": {
+        "name": "[코니스]에듀테이블 워커",
+        "age": "1개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1751435717819.jpg"
+      },
       "GDN0000005": {
         "name": "범블비",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589594111378.jpg"
+      },
+      "KDN0000094": {
+        "name": "[고덕점] 츄츄레일",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558485823.png"
       },
       "KDN0000120": {
         "name": "[고덕점] 뉴 알파벳 학습 버스",
@@ -3230,20 +3225,10 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628067044547.png"
       },
-      "KDN0000063": {
-        "name": "[고덕점] 소방차",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540692173.png"
-      },
       "KDN0000124": {
         "name": "[고덕점] 엄마까투리 멜로디 풍차",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541777375.png"
-      },
-      "KDN0000094": {
-        "name": "[고덕점] 츄츄레일",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558485823.png"
       },
       "KDN0000041": {
         "name": "[고덕점] 프레스 & 스테이 감각놀이 블럭세트",
@@ -3349,6 +3334,11 @@
         "name": "응급차량미니카13종",
         "age": "48개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1598948294409.JPG"
+      },
+      "GBN0000047": {
+        "name": "해양동물세트7종",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1599029181805.jpg"
       },
       "GCN0000014": {
         "name": "스탠드밴드",
@@ -4275,6 +4265,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1733296212888.jpg"
       },
+      "CDN0000098": {
+        "name": "[블루래빗]아기오리랑 마마덕",
+        "age": "1개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1751433333649.jpg"
+      },
       "CGN0000105": {
         "name": "[타이니러브]수더메도우 모빌(흑백+홀더)",
         "age": "1개월 이상 ~",
@@ -4354,6 +4349,11 @@
         "name": "댄싱로봇빗벨",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599029060560.jpg"
+      },
+      "GBN0000046": {
+        "name": "디럭스농장동물세트18종",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1599029236260.jpg"
       },
       "GBN0000045": {
         "name": "디럭스야생동물세트24종",
