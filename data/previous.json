@@ -281,6 +281,11 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703565643770.jpg"
       },
+      "CCN0000024": {
+        "name": "[비키즈]뮤직센터(10-IN-1)",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1751432864086.png"
+      },
       "ADN0000059": {
         "name": "[키움하우스]라이트업뮤지컬버스",
         "age": "24개월 이상 ~",
@@ -2838,11 +2843,6 @@
         "age": "1개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1636357452539.jpg"
       },
-      "CGN0000090": {
-        "name": "[택배][브라이트스타트]비행기 액티비티 점퍼",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349061197.png"
-      },
       "CGN0000092": {
         "name": "[택배][리틀타익스]리틀코지쿠페 액티비티센터(보행기)",
         "age": "6개월 이상 ~",
@@ -3180,11 +3180,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710553879560.png"
       },
-      "DDN0000117": {
-        "name": "[브라이트스타트]롤링몽키 구르는 원숭이 멜로디",
-        "age": "1개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1659664664147.jpg"
-      },
       "CFN0000011": {
         "name": "밴츠붕붕카(화이트)",
         "age": "36개월 이상 ~",
@@ -3204,6 +3199,11 @@
         "name": "[고덕점] 그루밍 캣",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702537904906.png"
+      },
+      "DDN0000117": {
+        "name": "[브라이트스타트]롤링몽키 구르는 원숭이 멜로디",
+        "age": "1개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1659664664147.jpg"
       },
       "DDN0000168": {
         "name": "[브이텍]멜로디 덤프트럭",
@@ -3879,6 +3879,11 @@
         "name": "[하바]낚시놀이",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628070193297.png"
+      },
+      "DDN0000082": {
+        "name": "[오차드]우체통게임",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628070705376.png"
       },
       "DAN0000005": {
         "name": "[리틀]뉴액티비티가든",
@@ -5120,6 +5125,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730354033397.jpg"
       },
+      "ACN0000015": {
+        "name": "[브이텍]도형끼우기 드럼",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1731976998760.png"
+      },
       "GBN0000152": {
         "name": "[립프로그]스위트 트릿 뮤지컬 티 세트",
         "age": "36개월 이상 ~",
@@ -5149,11 +5159,6 @@
         "name": "[베이비아인슈타인]매직터치 계산대",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1751433258399.jpg"
-      },
-      "ADN0000065": {
-        "name": "DJ 뮤직테이블",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1761877671704.JPG"
       },
       "AGN0000022": {
         "name": "우드 디데이 토퍼",
@@ -5499,11 +5504,6 @@
         "name": "[아이존]뽀로로 변신경찰본부",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710562468306.png"
-      },
-      "DDN0000142": {
-        "name": "[코닉스]뽀로로 피크닉 버스",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710563063352.png"
       },
       "DCN0000016": {
         "name": "[타요]뮤직 플레이세트",
