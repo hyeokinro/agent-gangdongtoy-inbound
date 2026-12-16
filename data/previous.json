@@ -1086,11 +1086,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1710557748524.png"
       },
-      "CFN0000002": {
-        "name": "3단계변형운전놀이자전거",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_110.jpg"
-      },
       "KBN0000052": {
         "name": "[고덕점] 색이 변하는 쿠키오븐",
         "age": "36개월 이상 ~",
@@ -3145,6 +3140,11 @@
         "age": "1개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617779135844.jpg"
       },
+      "GDN0000061": {
+        "name": "클라부 경찰추격전놀이세트",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1598949302607.JPG"
+      },
       "KDN0000094": {
         "name": "[고덕점] 츄츄레일",
         "age": "12개월 이상 ~",
@@ -3350,15 +3350,15 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1733277205094.jpg"
       },
-      "KDN0000041": {
-        "name": "[고덕점] 프레스 & 스테이 감각놀이 블럭세트",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703565996531.png"
-      },
       "KDN0000061": {
         "name": "[고덕점] 엔젤워터폴",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702542292702.jpg"
+      },
+      "KDN0000041": {
+        "name": "[고덕점] 프레스 & 스테이 감각놀이 블럭세트",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703565996531.png"
       },
       "DDN0000156": {
         "name": "[손오공]옥토넛탐험선B & 콰지피규어",
@@ -3899,11 +3899,6 @@
         "name": "[주영이엔시]뽀로로 멜로디 생일케이크",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1660204874946.jpg"
-      },
-      "ABN0000035": {
-        "name": "[리틀타익스]퍼스트세탁기",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1660206005550.jpg"
       },
       "GDN0000131": {
         "name": "[하베브릭스]빅에듀큐브",
