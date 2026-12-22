@@ -1186,11 +1186,6 @@
         "age": "60개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628070805892.png"
       },
-      "CDN0000073": {
-        "name": "[코닉스]뽀로로스쿨버스",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1650521449972.PNG"
-      },
       "GDN0000053": {
         "name": "달팽이 폴어롱토이",
         "age": "1개월 이상 ~",
@@ -1645,11 +1640,6 @@
         "name": "[하바]연못알아볼까요?",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628070147910.png"
-      },
-      "AGN0000017": {
-        "name": "[디즈니베이비] 캐릭터 멜로디 모빌",
-        "age": "1개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710480302286.JPG"
       },
       "GDN0000001": {
         "name": "제니쥬",
@@ -3250,11 +3240,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539301320.png"
       },
-      "KDN0000042": {
-        "name": "[고덕점] 컵쌓기 & 액티비티 볼 세트",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539581250.png"
-      },
       "KDN0000040": {
         "name": "[고덕점] 스스로 굴러가는 3in1매직볼",
         "age": "6개월 이상 ~",
@@ -3999,11 +3984,6 @@
         "name": "[Land of B] 히포팝핑피아노",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1733296212888.jpg"
-      },
-      "CGN0000105": {
-        "name": "[타이니러브]수더메도우 모빌(흑백+홀더)",
-        "age": "1개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1751435286403.jpg"
       },
       "GDN0000192": {
         "name": "[브이텍] 대형 자동차 수송트럭",
@@ -5075,6 +5055,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540248063.png"
       },
+      "KAN0000009": {
+        "name": "[고덕점] 액티비티 가든",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541625180.png"
+      },
       "KDN0000064": {
         "name": "[고덕점] 스쿨버스",
         "age": "24개월 이상 ~",
@@ -5249,6 +5234,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1793323967383.png"
       },
+      "HSN0000174": {
+        "name": "[산타팩]산타원피스(XL)+주머니",
+        "age": "60개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1795051402052.png"
+      },
       "HSN0000121": {
         "name": "[파티팩]리틀덕슈트 핑크(S)+촬영천",
         "age": "1개월 이상 ~",
@@ -5333,6 +5323,11 @@
         "name": "[산타팩]트리장식 양말+오너먼트B",
         "age": "60개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1795057096436.png"
+      },
+      "HSN0000171": {
+        "name": "[산타팩]산타원피스(S)+장갑",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1795050405122.png"
       },
       "HSN0000064": {
         "name": "[물놀이팩]목욕놀이인형+목욕책",
@@ -5524,6 +5519,11 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1793333897163.png"
       },
+      "HSN0000137": {
+        "name": "[파티팩]캡틴아메리카 슈트(XS)",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1793334030761.png"
+      },
       "HSN0000123": {
         "name": "[파티팩]짱구감성 유치원룩 블루(XS)+가방",
         "age": "12개월 이상 ~",
@@ -5668,6 +5668,11 @@
         "name": "[놀이팩]커들반 인형(코끼리)",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1773301749300.png"
+      },
+      "HSN0000192": {
+        "name": "[산타팩]벽트리A",
+        "age": "60개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1795056461840.png"
       },
       "HSN0000044": {
         "name": "[놀이팩]콩순이 강아지랑 목욕놀이",
