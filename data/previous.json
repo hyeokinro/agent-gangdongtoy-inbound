@@ -201,11 +201,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703559305014.png"
       },
-      "ABN0000046": {
-        "name": "[리틀타익스]퍼스트 계산대놀이 유아계산대",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730168762213.png"
-      },
       "GDN0000203": {
         "name": "[러닝리소스] 카운팅 쉐입스 터틀 세트",
         "age": "12개월 이상 ~",
@@ -1235,11 +1230,6 @@
         "name": "뉴 과일꼭지퍼즐",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_91.jpg"
-      },
-      "ADN0000063": {
-        "name": "[브이텍]밸런싱 링쌓기저울",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730168862339.png"
       },
       "DBN0000030": {
         "name": "[영실업]콩순이 알록달록 카페놀이",
@@ -3095,6 +3085,11 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617768000520.jpg"
       },
+      "GBN0000157": {
+        "name": "[미미월드] 똘똘이 딸기농장",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765255156192.png"
+      },
       "DDN0000067": {
         "name": "[애니블록]퍼즐올인원팩",
         "age": "36개월 이상 ~",
@@ -3290,10 +3285,10 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617771888983.jpg"
       },
-      "KDN0000129": {
-        "name": "[고덕점] 가드닝카트",
+      "KDN0000090": {
+        "name": "[고덕점] 로더심플 페리보트",
         "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702537773284.png"
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538885631.png"
       },
       "KDN0000085": {
         "name": "[고덕점] 빅정글 파이터",
@@ -4119,6 +4114,11 @@
         "name": "베이비 종합세트",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1562809756803.jpg"
+      },
+      "GBN0000007": {
+        "name": "원목마켓놀이",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589592811719.JPG"
       },
       "GDN0000019": {
         "name": "빙글빙글 옥토퍼스",
