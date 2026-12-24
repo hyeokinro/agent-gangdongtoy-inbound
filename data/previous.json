@@ -1616,15 +1616,15 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599032199643.jpg"
       },
-      "KDN0000076": {
-        "name": "[고덕점] 얼리러닝-맥도날드농장",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539159047.png"
-      },
       "GBN0000004": {
         "name": "뷰티드레서화장대",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599031788346.jpg"
+      },
+      "KDN0000076": {
+        "name": "[고덕점] 얼리러닝-맥도날드농장",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539159047.png"
       },
       "GEN0000007": {
         "name": "Earth colors cubes set",
@@ -2431,11 +2431,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1594089810516.jpg"
       },
-      "GBN0000150": {
-        "name": "[립프로그]피자카트",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1733277688466.jpg"
-      },
       "CCN0000020": {
         "name": "[베이비아인슈타인]플립기타 2in 1",
         "age": "12개월 이상 ~",
@@ -2546,6 +2541,11 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702537757084.png"
       },
+      "GBN0000150": {
+        "name": "[립프로그]피자카트",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1733277688466.jpg"
+      },
       "GDN0000204": {
         "name": "[하베브릭스] 꼬마몬테 숫자미로",
         "age": "36개월 이상 ~",
@@ -2632,11 +2632,6 @@
         "name": "[택배]걸음마학습기(한영그린)",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_122.jpg"
-      },
-      "CFN0000028": {
-        "name": "[택배]뽀로로 멜로디 포크레인",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1795572920217.png"
       },
       "CGY0000042": {
         "name": "[택배][이븐플로]젬세션점프런",
@@ -4500,11 +4495,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617777417574.jpg"
       },
-      "AGN0000013": {
-        "name": "[콤비]보행기",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617779278159.jpg"
-      },
       "DDN0000074": {
         "name": "[하바]연못알아볼까요?",
         "age": "24개월 이상 ~",
@@ -4634,6 +4624,11 @@
         "name": "[고덕점] 뽀로로 코딩 샌드위치가게",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540225103.png"
+      },
+      "KDN0000046": {
+        "name": "[고덕점] 엄마까투리 디럭스 트리 하우스",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541753455.png"
       },
       "KDN0000049": {
         "name": "[고덕점] 엄마까투리 어드벤쳐 플레이세트",
@@ -5549,11 +5544,6 @@
         "name": "[리틀타익스] 리틀 꼬마 스쿠터",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765260148652.png"
-      },
-      "GAN0000048": {
-        "name": "[베네베네] 3in1 라이언 멀티 유아농구대",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765422869731.png"
       },
       "GDN0000219": {
         "name": "[브이텍] 다이노 먹이주기",
