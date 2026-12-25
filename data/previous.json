@@ -1461,11 +1461,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628060529162.png"
       },
-      "GAN0000037": {
-        "name": "액티비티 코끼리 농구대",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701162004479.png"
-      },
       "GBN0000049": {
         "name": "티세트(테라&블루)",
         "age": "36개월 이상 ~",
@@ -2516,11 +2511,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701167208501.png"
       },
-      "GGN0000006": {
-        "name": "4in1아기체육관/걸음마보조기겸용",
-        "age": "1개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589874455587.jpg"
-      },
       "GDN0000219": {
         "name": "[브이텍] 다이노 먹이주기",
         "age": "12개월 이상 ~",
@@ -3100,6 +3090,16 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599026341182.jpg"
       },
+      "CGN0000107": {
+        "name": "[코니스]에듀테이블 워커",
+        "age": "1개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1751435717819.jpg"
+      },
+      "GDN0000187": {
+        "name": "[브이텍]스마트 러닝 태블릿",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1733278331836.jpg"
+      },
       "DDN0000067": {
         "name": "[애니블록]퍼즐올인원팩",
         "age": "36개월 이상 ~",
@@ -3265,15 +3265,10 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1599031257691.jpg"
       },
-      "CDN0000007": {
-        "name": "더티디거포크레인",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_59.jpg"
-      },
-      "KDN0000117": {
-        "name": "[고덕점] 메가 레이싱트랙",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539190258.png"
+      "GDN0000132": {
+        "name": "[브이텍]나잡아봐 야옹이",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1671504425776.PNG"
       },
       "CDN0000075": {
         "name": "[아이코닉스]타요 엘리베이터 중앙차고지",
@@ -3299,6 +3294,11 @@
         "name": "[고덕점] 로더심플 페리보트",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538885631.png"
+      },
+      "KDN0000117": {
+        "name": "[고덕점] 메가 레이싱트랙",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539190258.png"
       },
       "KDN0000085": {
         "name": "[고덕점] 빅정글 파이터",
@@ -3749,6 +3749,11 @@
         "name": "멀티플렉스75p(스퀴즈)",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_70.jpg"
+      },
+      "CEN0000002": {
+        "name": "뉴 과일꼭지퍼즐",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_91.jpg"
       },
       "CFN0000002": {
         "name": "3단계변형운전놀이자전거",
@@ -4860,11 +4865,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1607416150406.jpg"
       },
-      "AAN0000000": {
-        "name": "[브라이트]라이언스텝터",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617758904028.jpg"
-      },
       "ABN0000012": {
         "name": "[립프로그]BBQ 카트",
         "age": "24개월 이상 ~",
@@ -4989,6 +4989,11 @@
         "name": "옥토넛 음악대장 악기세트",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701164695841.png"
+      },
+      "GDN0000146": {
+        "name": "RC우주선범퍼 [개구리]",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701166601294.png"
       },
       "GDN0000150": {
         "name": "빙글빙글 스피닝 헬리콥터",
@@ -5574,6 +5579,11 @@
         "name": "[아이코닉스] 집게트럭 너클",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765247221844.png"
+      },
+      "GDN0000204": {
+        "name": "[하베브릭스] 꼬마몬테 숫자미로",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765257728259.png"
       },
       "GFN0000007": {
         "name": "[리틀타익스] 리틀 꼬마 스쿠터",
