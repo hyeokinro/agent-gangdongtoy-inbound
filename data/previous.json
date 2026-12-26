@@ -3105,11 +3105,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1566625939129.jpg"
       },
-      "KDN0000063": {
-        "name": "[고덕점] 소방차",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540692173.png"
-      },
       "GBN0000168": {
         "name": "[슐라이히] 공룡 9종 세트",
         "age": "36개월 이상 ~",
@@ -3119,6 +3114,11 @@
         "name": "[사라앤]도로레스&카스버트",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1617771643713.jpg"
+      },
+      "GBN0000027": {
+        "name": "데코 케이크세트",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589593589387.jpg"
       },
       "ABN0000028": {
         "name": "[영실업]콩순이 아기하마 양치놀이",
@@ -3169,6 +3169,11 @@
         "name": "[고덕점] 빙글빙글 타요주차장놀이",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539625068.png"
+      },
+      "KDN0000063": {
+        "name": "[고덕점] 소방차",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540692173.png"
       },
       "KDN0000059": {
         "name": "[고덕점] 스키핑스톤",
@@ -3474,11 +3479,6 @@
         "name": "[고덕점] 리얼청소차",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538979549.png"
-      },
-      "KDN0000088": {
-        "name": "[고덕점] 리틀 트레인",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539001900.png"
       },
       "KDN0000140": {
         "name": "[고덕점] 바하마낚시게임",
@@ -3989,11 +3989,6 @@
         "name": "[영실업] 뉴 또봇 Z",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765431502187.png"
-      },
-      "CDN0000006": {
-        "name": "더티디거불더저",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_58.jpg"
       },
       "CEN0000017": {
         "name": "운송수단청키퍼즐",
@@ -4809,6 +4804,11 @@
         "name": "[오차드]도로퍼즐",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628070332927.png"
+      },
+      "DDN0000096": {
+        "name": "[레고]주차장과세차장",
+        "age": "24개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628071415258.png"
       },
       "DDN0000112": {
         "name": "[큐비]동물똥세트",
