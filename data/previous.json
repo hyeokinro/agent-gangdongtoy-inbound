@@ -96,11 +96,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1733296123906.jpg"
       },
-      "KDN0000097": {
-        "name": "[고덕점] 스스로 움직이는 모험왕 공룡",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702541007768.png"
-      },
       "GBN0000021": {
         "name": "허니비마켓 달걀상자",
         "age": "36개월 이상 ~",
@@ -230,11 +225,6 @@
         "name": "[러닝리소스] 넘버블럭스 레인보우 카운팅 버스",
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765257533508.png"
-      },
-      "ABN0000032": {
-        "name": "[미미월드]뽀로로 소방서",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1660204364533.PNG"
       },
       "GDN0000151": {
         "name": "러닝 이모션 공작새",
@@ -670,11 +660,6 @@
         "name": "재활용트럭",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/toy_2019_84.jpg"
-      },
-      "AGN0000014": {
-        "name": "학습 테이블 멜로디 에듀 테이블",
-        "age": "6개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1672204953272.png"
       },
       "GDN0000084": {
         "name": "[바조]캐슬블럭과 강아지",
@@ -1296,11 +1281,6 @@
         "age": "1개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1751435286403.jpg"
       },
-      "GFN0000003": {
-        "name": "레트로로켓",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590400786.jpg"
-      },
       "GCN0000009": {
         "name": "멜로디 곤충피아노",
         "age": "6개월 이상 ~",
@@ -1475,6 +1455,11 @@
         "name": "[고덕점] 스마트 러닝 액티비티 에듀볼",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702540952834.png"
+      },
+      "GFN0000003": {
+        "name": "레트로로켓",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589590400786.jpg"
       },
       "KAN0000015": {
         "name": "[고덕점] 로보카폴리 볼링세트",
@@ -3035,6 +3020,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702542513703.png"
       },
+      "ADN0000026": {
+        "name": "[코니토이스]에듀테이블",
+        "age": "1개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617773785367.jpg"
+      },
       "ADN0000054": {
         "name": "노래하고 말하는 전화기",
         "age": "36개월 이상 ~",
@@ -3165,10 +3155,10 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589865680222.jpg"
       },
-      "KDN0000102": {
-        "name": "[고덕점] 띠띠뽀 말하는 관제센터 놀이세트",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558028279.png"
+      "DDN0000044": {
+        "name": "[플랜토이즈]망치놀이",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628067044547.png"
       },
       "DDN0000062": {
         "name": "[맥포머스]애니멀세트",
@@ -3264,6 +3254,11 @@
         "name": "[고덕점] 엔젤워터폴",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702542292702.jpg"
+      },
+      "KDN0000102": {
+        "name": "[고덕점] 띠띠뽀 말하는 관제센터 놀이세트",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558028279.png"
       },
       "KDN0000094": {
         "name": "[고덕점] 츄츄레일",
