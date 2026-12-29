@@ -2720,11 +2720,6 @@
       }
     },
     "wait": {
-      "AAN0000003": {
-        "name": "[아이팜]토이 웨건",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1617759639390.jpg"
-      },
       "ABN0000021": {
         "name": "[캐스돈]다이슨청소기",
         "age": "36개월 이상 ~",
@@ -3065,11 +3060,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703565643770.jpg"
       },
-      "GAN0000036": {
-        "name": "클래식 러닝홈",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1701161760824.png"
-      },
       "DDN0000026": {
         "name": "[자노드]피사의사탑",
         "age": "60개월 이상 ~",
@@ -3190,11 +3180,6 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702539190258.png"
       },
-      "CDN0000075": {
-        "name": "[아이코닉스]타요 엘리베이터 중앙차고지",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1672207261044.jpg"
-      },
       "CDN0000017": {
         "name": "리틀러닝홈동물농장",
         "age": "12개월 이상 ~",
@@ -3220,15 +3205,20 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1659664641010.jpg"
       },
-      "DDN0000024": {
-        "name": "[블루]자이언트펭글루",
-        "age": "48개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628060855186.png"
+      "GBN0000167": {
+        "name": "[캐스B] 플레이 트렌드스타일 미용놀이",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765342907023.png"
       },
-      "DDN0000044": {
-        "name": "[플랜토이즈]망치놀이",
+      "GDN0000026": {
+        "name": "레코딩무선전화놀이",
         "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1628067044547.png"
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1589865680222.jpg"
+      },
+      "KDN0000102": {
+        "name": "[고덕점] 띠띠뽀 말하는 관제센터 놀이세트",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558028279.png"
       },
       "DDN0000062": {
         "name": "[맥포머스]애니멀세트",
@@ -3325,11 +3315,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702542292702.jpg"
       },
-      "KDN0000102": {
-        "name": "[고덕점] 띠띠뽀 말하는 관제센터 놀이세트",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703558028279.png"
-      },
       "KDN0000094": {
         "name": "[고덕점] 츄츄레일",
         "age": "12개월 이상 ~",
@@ -3409,11 +3394,6 @@
         "name": "[홀라베이비] 스마트 러닝 트레인 붕붕카",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765336377938.png"
-      },
-      "GBN0000167": {
-        "name": "[캐스B] 플레이 트렌드스타일 미용놀이",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765342907023.png"
       },
       "GDN0000212": {
         "name": "[맥포머스] 애니멀 점블 60PCS",
@@ -4384,11 +4364,6 @@
         "name": "[윈펀] 멜로디 재활용트럭",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765248693569.png"
-      },
-      "GBN0000164": {
-        "name": "[립프로그] 아이스크림카트 한영버전(노랑)",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765260025590.png"
       },
       "GDN0000220": {
         "name": "[맥포머스] 마이퍼스트 54pcs",
