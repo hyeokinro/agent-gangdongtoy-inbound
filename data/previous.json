@@ -786,11 +786,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703564446654.png"
       },
-      "KDN0000150": {
-        "name": "[고덕점]큐블로 매직큐브  자석블럭",
-        "age": "36개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1729910311268.png"
-      },
       "GCN0000027": {
         "name": "[하페] 톡톡 벤치 하우스 실로폰 놀이",
         "age": "6개월 이상 ~",
@@ -2900,6 +2895,11 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765257074054.png"
       },
+      "GDN0000203": {
+        "name": "[러닝리소스] 카운팅 쉐입스 터틀 세트",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765257241905.png"
+      },
       "GDN0000205": {
         "name": "[브루더] MAN 로더",
         "age": "36개월 이상 ~",
@@ -3745,11 +3745,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1590036737966.jpg"
       },
-      "GCN0000012": {
-        "name": "악기 웨이브드럼(레드)",
-        "age": "12개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1590041042006.JPG"
-      },
       "GEN0000034": {
         "name": "사파리입체퍼즐",
         "age": "24개월 이상 ~",
@@ -3969,6 +3964,11 @@
         "name": "[브이텍]스스로굴러가는깜짝볼",
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1711690751785.jpg"
+      },
+      "ADN0000063": {
+        "name": "[브이텍]밸런싱 링쌓기저울",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730168862339.png"
       },
       "CDN0000091": {
         "name": "[브이텍]스마트 러닝 태블릿",
@@ -5400,6 +5400,11 @@
         "age": "36개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538363714.png"
       },
+      "KBN0000082": {
+        "name": "[고덕점] 레드 커피 머신",
+        "age": "36개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1702538844166.png"
+      },
       "KDN0000143": {
         "name": "[고덕점] 리얼소방차",
         "age": "24개월 이상 ~",
@@ -5534,6 +5539,11 @@
         "name": "[리틀타익스] 리틀 꼬마 스쿠터",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1765260148652.png"
+      },
+      "GDN0000219": {
+        "name": "[브이텍] 다이노 먹이주기",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1765427846054.png"
       },
       "GDN0000224": {
         "name": "[초이락] 헬로카봇 루크X",
