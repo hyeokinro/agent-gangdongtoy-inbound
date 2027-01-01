@@ -1266,11 +1266,6 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1589871945410.jpg"
       },
-      "CDN0000098": {
-        "name": "[블루래빗]아기오리랑 마마덕",
-        "age": "1개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1751433333649.jpg"
-      },
       "ADN0000008": {
         "name": "[플레이포에버]자동차5",
         "age": "36개월 이상 ~",
@@ -1320,6 +1315,11 @@
         "name": "탐험선B & 피규어",
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1701223971684.png"
+      },
+      "KAN0000014": {
+        "name": "[고덕점] 뉴 뽀로로 노래하는 안전그네",
+        "age": "12개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1703568143126.png"
       },
       "GCN0000015": {
         "name": "아기드럼",
@@ -2241,6 +2241,11 @@
         "age": "24개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1628067151991.png"
       },
+      "GAN0000020": {
+        "name": "브이텍 걸음마보조기",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1594089810516.jpg"
+      },
       "GEN0000017": {
         "name": "멘델의 유전법칙",
         "age": "1개월 이상 ~",
@@ -3075,11 +3080,6 @@
         "age": "6개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730354108511.jpg"
       },
-      "CFN0000024": {
-        "name": "[씨투엠뉴]랜드로버 붕붕카",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1752294330979.png"
-      },
       "ABN0000040": {
         "name": "[영실업]콩콩이와 119병원세트",
         "age": "36개월 이상 ~",
@@ -3770,11 +3770,6 @@
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349337538.png"
       },
-      "CBN0000058": {
-        "name": "[리틀타익스]퍼스트 냉장고",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349834025.png"
-      },
       "DDN0000171": {
         "name": "[브이텍]밸런싱 링쌓기저울",
         "age": "12개월 이상 ~",
@@ -4049,6 +4044,11 @@
         "name": "[고덕점] 뉴 뽀로로 노래하는 안전그네",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1703568143126.png"
+      },
+      "DDN0000126": {
+        "name": "[브이텍]액티비티 에듀 테이블",
+        "age": "6개월 이상 ~",
+        "image": "https://www.gdkids.or.kr:8443/upload/toy/1710225570766.png"
       },
       "DBN0000042": {
         "name": "[토이트론]달님이카페놀이",
@@ -4869,11 +4869,6 @@
         "name": "[윈펀]꼬꼬댁 놀이동산",
         "age": "12개월 이상 ~",
         "image": "https://www.gdkids.or.kr:8443/upload/toy/1730169140088.png"
-      },
-      "CBN0000065": {
-        "name": "[립프로그]아이스크림카트 민트초코",
-        "age": "24개월 이상 ~",
-        "image": "https://www.gdkids.or.kr:8443/upload/toy/1730349245017.png"
       },
       "CBN0000063": {
         "name": "[리틀타익스]퍼스트 계산대놀이 유아계산대",
